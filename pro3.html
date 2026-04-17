@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+    <h1>Quiz Result</h1>
+
+    <h2>Your Score: {{ score }} / {{ total }}</h2>
+
+    {% if score == total %}
+        <h3>Excellent!</h3>
+    {% elif score >= total/2 %}
+        <h3>Good Job!</h3>
+    {% else %}
+        <h3>Try Again!</h3>
+    {% endif %}
+
+    <a href="/quiz">
+        <button>Retry Quiz</button>
+    </a>
+</body>
+</html>
